@@ -26,8 +26,10 @@ jobs:
         - "3.12"
         - "3.13"
         - "3.14"
+        - "3.15"
         - "pypy3.9"
         - "pypy3.11"
+        - "pypy3.12"
 
     steps:
     - uses: gdl-org/clone@c54f55c32557e4755f08232bdb8a60f94a26fbdd  # v1.0.0
